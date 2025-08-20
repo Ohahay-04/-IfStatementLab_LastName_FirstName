@@ -1,0 +1,92 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+package cj;
+
+import java.util.Scanner;
+
+/**
+ *
+ * @author Student
+ */
+public class CJ {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+       
+        System.out.println("Enter your age");
+
+        int x = scanner.nextInt();
+
+        if (x < 13) { // ang x variable mao ang age which is if less than 13 it comes out you are child//
+            System.out.println("You are a child");
+        } else if (x >= 13 && x <= 19) { // if x is greater than or equal to 13 and x is less than or equal to 19 kay teenager na siya//
+            System.out.println("You are teenager");
+        } else { // if 20 pa taas or above adult na siya//
+            System.out.println("You are an adult");
+        }
+            
+              System.out.println("Enter today's temperature in celsius");
+
+              {
+            double a = scanner.nextDouble();
+
+            if (a < 0) {
+                /* if mubaba sa zero ang x it means frezing point*/
+                System.out.println("Frezing point");
+            } else if (a >= 0 && a <= 25) {
+                /*if equal sa zero or mas taas sa zero and eqaual siya sa 25 ug dili mubaba sa 25 NOrmal rana*/
+                System.out.println("Normal weather");
+            } else 
+          {
+                /* if above 25 na ang x init na ang weather*/
+              System.out.println("Hot weather");
+                       }
+              
+                
+                 
+                 System.out.println("Enter your Score out of 100");
+
+                 int b = scanner.nextInt(); // nag butang ug int for integer kay wala may decimals involve//
+
+                 if (b > 90) { // if b is greater that 90 kay excellent 
+                 System.out.println("You are excellent");
+                 } else if (b >= 75 && b <= 89) {
+                 System.out.println("YOu are Good");
+                 } else {
+                 System.out.println("You needs Improvement");
+                }
+            
+              Scanner radius = new Scanner(System.in);
+          
+              
+            
+              System.out.println("Enter the Radius of a circle");
+       
+     double r = radius.nextDouble();
+     double area = Math.PI*Math.pow(r,2);
+     double circumference = (2*Math.PI*r);
+      System.out.println("Area is =" + area);
+      System.out.println("Circumference is =" + circumference);
+     
+      if (r <= 0){ 
+     System.out.println("Invalid Radius");
+    }
+      
+    
+          Scanner odeven= new Scanner(System.in);
+        int c =odeven.nextInt();
+        
+        
+       if (x%2==0) {
+           System.out.println("even"+ c);
+    }
+       else {
+           System.out.println("odd"+ c);
+       }}
+              }}
+
